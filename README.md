@@ -123,3 +123,13 @@ get_unique_countries.py  →  unique_countries.csv
 
 - All API calls run concurrently but respect the rate limit
 - Countries returning 404 are logged in the errors file (these are "missing from the broker platform")
+
+## LLM Usage
+
+This project was developed with LLM assistance (Claude). My contributions:
+
+- **Architecture decisions**: async with rate limiting, pipeline structure, separation of concerns
+- **Data flow design**: input/output file structure, error handling strategy, separate error CSV
+- **Requirements analysis**: understanding the assignment, defining what "country with airport" means
+
+The LLM assisted with implementation details and boilerplate code.
